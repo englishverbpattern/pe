@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>그림으로 말하는 to부정사 · 영상</title>
+<style>
+  :root { --bg: #fdedcf; --ink: #203754; --soft: #5a6b80; --accent: #be3a1c; --pill: #f4deba; --coral: #e46a4e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 19px/1.6 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 40px 20px 60px; }
+  .brand { color: var(--coral); font-weight: 800; letter-spacing: .04em; font-size: 15px; }
+  h1 { font-size: 30px; line-height: 1.3; margin: 6px 0 4px; }
+  p { margin: 10px 0; color: var(--soft); }
+  .note { background: #fff7e8; border-radius: 14px; padding: 14px 16px; color: var(--ink); }
+  a.go { display: block; margin: 22px 0; padding: 18px 20px; border-radius: 16px; background: var(--accent); color: #fff9ee; font-size: 22px; font-weight: 800; text-align: center; text-decoration: none; }
+  a.go.soft { background: var(--soft); }
+  ol { list-style: none; padding: 0; margin: 20px 0; }
+  li a { display: flex; gap: 12px; padding: 14px 16px; margin: 8px 0; border-radius: 14px; background: var(--pill); color: var(--ink); text-decoration: none; font-weight: 600; }
+  li b { color: var(--accent); min-width: 3.2em; }
+  li.off a { opacity: .5; pointer-events: none; }
+  li.off a::after { content: "준비 중"; margin-left: auto; font-size: 15px; font-weight: 500; color: var(--soft); }
+  li.here a { outline: 3px solid var(--coral); }
+</style>
+</head>
+<body>
+<main id="app">
+  <div class="brand">그림으로 말하는 to부정사</div>
+  <h1>영상 안내</h1>
+  <p>영상 주소를 불러오는 중입니다.</p>
+</main>
+<script src="links.js"></script>
+<script>
+// 「그림으로 말하는 to부정사」 책 속 QR은 이 쪽으로 온다:  ?1-5 = 1권 5장, ?3-28 = 3권 28장(장 번호는 책과 같은 1~30),  ?1 = 1권 차례,  (없음) = 세 권 차례.
+// 영상 주소는 links.js 한 곳에서만 바뀐다 (make_links.py 가 videos.json 을 읽어 만든다).
+(function () {
+  var app = document.getElementById("app");
+  var L = window.LINKS || {}, CH = window.CHANNEL || "https://www.youtube.com/@englishverbpattern";
+  var m = /^\??(\d+)(?:-(\d+))?/.exec(location.search || "");
+  var vol = m ? m[1] : null, les = m && m[2] ? +m[2] : null;
+  var B = vol && L[vol];
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  var brand = '<div class="brand">그림으로 말하는 to부정사</div>';
+  var channel = '<a class="go soft" href="' + CH + '">유튜브 채널로 가기</a>';
+
+  if (!B) {                                   // 주소에 권이 없거나 틀리면: 세 권 차례
+    var h = brand + "<h1>영상 안내</h1><p>보고 싶은 권을 고르세요.</p><ol>";
+    for (var v = 1; v <= 3; v++) if (L[v]) h += '<li><a href="?' + v + '"><b>' + v + "권</b><span>" + esc(L[v].name) + "</span></a></li>";
+    app.innerHTML = h + "</ol>" + channel;
+    return;
+  }
+  var idx = function (n) { return B.nums.indexOf(n); };
+  var url = function (n) { var i = idx(n); return i >= 0 ? (B.urls[i] || "") : ""; };
+  var title = function (n) { return B.titles[idx(n)]; };
+  var head = brand + "<h1>" + vol + "권 · " + esc(B.name) + "</h1>";
+
+  if (les && les >= 1 && B.nums.indexOf(les) >= 0 && url(les)) {   // 영상이 있으면 바로 보낸다
+    var to = url(les);
+    app.innerHTML = head + "<p>" + les + "장 · " + esc(title(les)) + "</p>" +
+      '<a class="go" href="' + to + '">영상 보러 가기</a><p>자동으로 넘어가지 않으면 위 단추를 눌러 주세요.</p>';
+    location.replace(to);
+    return;
+  }
+  var html = head;
+  if (les && les >= 1 && B.nums.indexOf(les) >= 0)
+    html += '<p class="note"><b>' + les + "장 · " + esc(title(les)) + "</b> 영상은 지금 준비하고 있습니다. 영상이 올라오면 같은 QR로 바로 볼 수 있어요.</p>";
+  html += "<ol>";
+  for (var i = 0; i < B.nums.length; i++) {
+    var n = B.nums[i], u = url(n);
+    html += '<li class="' + (u ? "" : "off") + (n === les ? " here" : "") + '"><a href="' + (u || "#") + '"><b>' + n + "장</b><span>" + esc(B.titles[i]) + "</span></a></li>";
+  }
+  html += "</ol>";
+  if (B.playlist) html += '<a class="go" href="' + B.playlist + '">' + vol + "권 재생목록으로 보기</a>";
+  app.innerHTML = html + channel;
+})();
+</script>
+<noscript><p style="padding:20px">영상은 유튜브 채널 <a href="https://www.youtube.com/@englishverbpattern">영어동사패턴</a>에서 보실 수 있습니다.</p></noscript>
+</body>
+</html>
