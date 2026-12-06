@@ -19,6 +19,16 @@
   li b { color: var(--accent); min-width: 3.2em; }
   li.off a { opacity: .45; pointer-events: none; }
   h2 { font-size: 18px; margin: 28px 0 0; color: var(--soft); }
+  .book { display: flex; gap: 16px; align-items: flex-start; margin: 22px 0; padding: 16px; border-radius: 18px; background: #fff7e8; }
+  .book img { width: 96px; border-radius: 6px; box-shadow: 0 2px 6px rgba(32,55,84,.25); flex: none; }
+  .book .t { flex: 1; min-width: 0; }
+  .book h3 { margin: 0 0 2px; font-size: 22px; }
+  .book .s { margin: 0 0 10px; font-size: 15px; }
+  a.buy { display: block; margin: 8px 0; padding: 13px 14px; border-radius: 12px; background: var(--ink); color: #fff9ee; font-size: 18px; font-weight: 800; text-decoration: none; }
+  a.buy.e { background: var(--accent); }
+  a.buy small { display: block; font-weight: 500; font-size: 14px; opacity: .85; }
+  a.alt { display: block; margin: 8px 0; padding: 13px 16px; border-radius: 12px; background: var(--pill); color: var(--ink); font-weight: 700; text-decoration: none; }
+  .note { font-size: 15px; }
 </style>
 </head>
 <body>
@@ -28,10 +38,28 @@
   <p>영상 주소를 불러오는 중입니다.</p>
 </main>
 <script src="links.js"></script>
+<script src="buy.js"></script>
 <script>
 // 「그림으로 말하는 전치사」 책 속 QR은 이 쪽으로 온다:  ?1-5  =  1권 5과,  ?1 = 1권 차례.   영상 주소는 links.js 한 곳에서만 고친다 (make_go.py 가 만듦).
 (function () {
   var app = document.getElementById("app");
+  if (/^\?buy/.test(location.search || "") && window.BUY) {     // ?buy : 책 사는 곳
+    var Y = window.BUY, h = '<div class="brand">한 그림 세 쓰임</div><h1>그림으로 말하는 전치사</h1><p>책을 고르고 서점 단추를 눌러 주세요.</p>';
+    var e2 = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+    Y.books.forEach(function (b) {
+      h += '<div class="book"><img src="' + b.cover + '" alt="' + b.vol + '권 표지"><div class="t"><h3>' + b.vol + "권 · " + e2(b.name) + '</h3><p class="s">' + e2(b.sub) + "</p>";
+      b.paper.forEach(function (s) { h += '<a class="buy" href="' + s.url + '">종이책 ' + Y.price.paper + "<small>" + e2(s.store) + "에서 사기 · 주문 뒤 인쇄해 보내 드립니다</small></a>"; });
+      b.ebook.forEach(function (s) { h += '<a class="buy e" href="' + s.url + '">전자책 ' + Y.price.ebook + "<small>" + e2(s.store) + "에서 사기 · 바로 볼 수 있습니다</small></a>"; });
+      h += "</div></div>";
+    });
+    h += "<h2>다른 서점에서 찾기</h2>";
+    Y.search.forEach(function (s) { h += '<a class="alt" href="' + s.url + '">' + e2(s.store) + "에서 찾아보기</a>"; });
+    h += '<p class="note">교보문고·알라딘에는 차례로 올라옵니다. 아직 안 보이면 예스24를 이용해 주세요.</p>';
+    h += '<a class="go" style="background:#5a6b80" href="' + window.CHANNEL + '">유튜브 채널로 가기</a>';
+    app.innerHTML = h;
+    document.title = "그림으로 말하는 전치사 · 책 사기";
+    return;
+  }
   var m = /^\??(\d+)(?:-(\d+))?/.exec(location.search || "");
   var vol = m ? m[1] : null, les = m && m[2] ? +m[2] : null;
   var B = vol && window.LINKS[vol];
