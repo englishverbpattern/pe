@@ -82,18 +82,18 @@ window.LINKS = {
    "계단 한자리에"
   ],
   "urls": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "https://youtu.be/Zciy-aZ-Anc",
+   "https://youtu.be/-JwbqLAq5VU",
+   "https://youtu.be/tI3pLmYynC8",
+   "https://youtu.be/T5D4LfypJgo",
+   "https://youtu.be/9oZ29u5thbE",
+   "https://youtu.be/e9fLOOPGuUc",
+   "https://youtu.be/yU5AWJ1iWL0",
+   "https://youtu.be/9LSpZH9FuI0",
+   "https://youtu.be/qHSXdjMWF2c",
+   "https://youtu.be/bWH6ILl2PMw",
+   "https://youtu.be/dcRTWr1ZYUI",
+   "https://youtu.be/LMcnrIaEhPc"
   ],
   "playlist": ""
  },
@@ -114,18 +114,18 @@ window.LINKS = {
    "이야기 · 가을 여행"
   ],
   "urls": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "https://youtu.be/X7TIsMeKKFE",
+   "https://youtu.be/x4i71INeiHY",
+   "https://youtu.be/QqrpzPjxwYw",
+   "https://youtu.be/1Cd0QfveSdY",
+   "https://youtu.be/z-ZWnBQ8CYM",
+   "https://youtu.be/mGi2s9jN8f0",
+   "https://youtu.be/4FL1Ry1LrtU",
+   "https://youtu.be/97PHtLr-dy4",
+   "https://youtu.be/T5GKyay7ixg",
+   "https://youtu.be/91myg0TIyAs",
+   "https://youtu.be/m_ttAJ0it3I",
+   "https://youtu.be/eOvHPaiy9fk"
   ],
   "playlist": ""
  },
@@ -146,18 +146,18 @@ window.LINKS = {
    "이야기 · 한 해 돌아보기"
   ],
   "urls": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "https://youtu.be/0fV5BURqSaE",
+   "https://youtu.be/mazsw-Nkr_o",
+   "https://youtu.be/BI-1aTKlKn8",
+   "https://youtu.be/80vqyaVm3II",
+   "https://youtu.be/PMfMBZ9nAt4",
+   "https://youtu.be/Hp1amjcdhkE",
+   "https://youtu.be/JZrtm0ggIRQ",
+   "https://youtu.be/LnGPY3ACCPk",
+   "https://youtu.be/TO52gv0KGXU",
+   "https://youtu.be/kdkdQw-INO0",
+   "https://youtu.be/BqdbfhJcM6U",
+   "https://youtu.be/Y-F0jT-6r0g"
   ],
   "playlist": ""
  }
