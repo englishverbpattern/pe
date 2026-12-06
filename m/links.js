@@ -2,7 +2,7 @@
 window.CHANNEL = "https://www.youtube.com/@englishverbpattern";
 window.LINKS = {
  "1": {
-  "name": "할 수 있어요 · 해도 돼요",
+  "name": "능력과 허락",
   "titles": [
    "할 수 있어요",
    "못 해요",
@@ -18,23 +18,23 @@ window.LINKS = {
    "할 수 있어요? 해도 돼요?"
   ],
   "urls": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "https://youtu.be/9pQ7lkkgVVo",
+   "https://youtu.be/pjy_Qx0TjX0",
+   "https://youtu.be/X1YqvKTTW-k",
+   "https://youtu.be/1UM2nkR6AD8",
+   "https://youtu.be/YfcgEbAHW6Y",
+   "https://youtu.be/3fMoq_dx-ws",
+   "https://youtu.be/YdNrVySHVyI",
+   "https://youtu.be/BGlJiY9oFas",
+   "https://youtu.be/va3p-T9UIsY",
+   "https://youtu.be/1HcelAplHYA",
+   "https://youtu.be/54fFUwgpEhk",
+   "https://youtu.be/w7Km46UwnDs"
   ],
   "playlist": ""
  },
  "2": {
-  "name": "해 주시겠어요?",
+  "name": "부탁과 제안",
   "titles": [
    "해 줄래요?",
    "해 주시겠어요?",
@@ -50,23 +50,23 @@ window.LINKS = {
    "이야기 · 하나의 첫돌"
   ],
   "urls": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "https://youtu.be/9n4VRioF77Y",
+   "https://youtu.be/e7shmVtifRY",
+   "https://youtu.be/4MdT1xR-Ygw",
+   "https://youtu.be/oRuLX8FmKHM",
+   "https://youtu.be/nC5s7IDZUok",
+   "https://youtu.be/RJ53JOSes74",
+   "https://youtu.be/jJFytQTX9D4",
+   "https://youtu.be/9beXqwtBgho",
+   "https://youtu.be/aWAxbnXLSVU",
+   "https://youtu.be/QIgx-iE5Mk4",
+   "https://youtu.be/i_YnnDnBKtA",
+   "https://youtu.be/sHqLb4KrHMk"
   ],
   "playlist": ""
  },
  "3": {
-  "name": "해야 해요, 하는 게 좋겠어요",
+  "name": "의무와 충고",
   "titles": [
    "해야 해요",
    "안 해도 돼요",
@@ -98,7 +98,7 @@ window.LINKS = {
   "playlist": ""
  },
  "4": {
-  "name": "할 거예요, 하고 싶어요",
+  "name": "마음과 계획",
   "titles": [
    "제가 할게요",
    "안 할게요",
@@ -130,7 +130,7 @@ window.LINKS = {
   "playlist": ""
  },
  "5": {
-  "name": "아마 그럴 거예요, 그랬나 봐요",
+  "name": "짐작과 후회",
   "titles": [
    "그럴 거예요",
    "아마 그럴 거예요",
