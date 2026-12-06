@@ -21,7 +21,7 @@ window.LINKS = {
    "https://youtu.be/RmcySwUfhCQ",
    "https://youtu.be/D80FeNCPndw",
    "https://youtu.be/l0LtqnWPCMY",
-   "https://youtu.be/cnJ3Exqig0w",
+   "https://youtu.be/L8GGIZ84bKg",
    "https://youtu.be/AtGgzqnIV0o",
    "https://youtu.be/E1FoZ8SNU8Y",
    "https://youtu.be/-4tELU3eqaI",
@@ -59,7 +59,7 @@ window.LINKS = {
    "https://youtu.be/HWV6V_57sIM",
    "https://youtu.be/cOiB-soMJy4",
    "https://youtu.be/ct4_LdQfpP4",
-   "https://youtu.be/OH9SH5ig9bQ",
+   "https://youtu.be/ZjuUKSVBLiU",
    "https://youtu.be/Iae4-ZQeR5I",
    "https://youtu.be/EuIv0XZ2dY8"
   ],
@@ -90,7 +90,7 @@ window.LINKS = {
    "https://youtu.be/lNIQB3VOeVg",
    "https://youtu.be/8cjijtkQdHE",
    "https://youtu.be/8fWJOWKp5_k",
-   "https://youtu.be/rjpRnWuYkIA",
+   "https://youtu.be/suGYrfI_UN8",
    "https://youtu.be/ChQoE6sJRaw",
    "https://youtu.be/TeD1lgRhwDo",
    "https://youtu.be/kbGDyc10x9o"
