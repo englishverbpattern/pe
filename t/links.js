@@ -28,18 +28,18 @@ window.LINKS = {
    "~할"
   ],
   "urls": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "https://youtu.be/psMapDYr2DM",
+   "https://youtu.be/id75p5CBVds",
+   "https://youtu.be/thuUoWy1Zrs",
+   "https://youtu.be/eJnpa3mtouk",
+   "https://youtu.be/r4vpPIOVQkc",
+   "https://youtu.be/sIIIIcaIbNU",
+   "https://youtu.be/RqqrTLaw43s",
+   "https://youtu.be/pt3B9dHMt8A",
+   "https://youtu.be/2opetUs-CLw",
+   "https://youtu.be/y6RbhPn04Ek"
   ],
-  "playlist": ""
+  "playlist": "https://www.youtube.com/playlist?list=PLBaldPWeKMIc"
  },
  "2": {
   "name": "자주 쓰는 말",
@@ -68,18 +68,18 @@ window.LINKS = {
    "~해 · ~하세요"
   ],
   "urls": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "https://youtu.be/4_SKg9khIsw",
+   "https://youtu.be/EqKqwTRXWg0",
+   "https://youtu.be/DDZQwAqTuAw",
+   "https://youtu.be/Zcsj_t0RDE0",
+   "https://youtu.be/EW01CWUf6mA",
+   "https://youtu.be/FU79_YfoB3U",
+   "https://youtu.be/4ahGpJ9352Y",
+   "https://youtu.be/Bj-FzO0cHmc",
+   "https://youtu.be/JNVFbdjOqJg",
+   "https://youtu.be/2bA_gt8Gl0w"
   ],
-  "playlist": ""
+  "playlist": "https://www.youtube.com/playlist?list=PLZFCCuhvJ0ac"
  },
  "3": {
   "name": "알면 좋은 말",
@@ -108,17 +108,17 @@ window.LINKS = {
    "to만 남기기"
   ],
   "urls": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "https://youtu.be/dsJDIJYrI5I",
+   "https://youtu.be/PtYbcRJAklM",
+   "https://youtu.be/H9KZtzuK8xk",
+   "https://youtu.be/bBrKurV2KW4",
+   "https://youtu.be/bMdsOLMiDrM",
+   "https://youtu.be/VHwddR6vdV4",
+   "https://youtu.be/9mAylp1vrXY",
+   "https://youtu.be/HFWGCm8Sxhs",
+   "https://youtu.be/bZTk9c0bRRg",
+   "https://youtu.be/zgUMpCG5Z-0"
   ],
-  "playlist": ""
+  "playlist": "https://www.youtube.com/playlist?list=PLROGXrGjMDOU"
  }
 };
