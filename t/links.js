@@ -22,22 +22,22 @@ window.LINKS = {
    "~하기",
    "~하기를",
    "~하기로",
-   "~하기가",
+   "~하기가 · ~하는 게 · ~하는 건",
    "~하는 걸",
    "~해야",
    "~할"
   ],
   "urls": [
-   "https://youtu.be/psMapDYr2DM",
-   "https://youtu.be/id75p5CBVds",
-   "https://youtu.be/thuUoWy1Zrs",
-   "https://youtu.be/eJnpa3mtouk",
-   "https://youtu.be/r4vpPIOVQkc",
-   "https://youtu.be/sIIIIcaIbNU",
-   "https://youtu.be/RqqrTLaw43s",
-   "https://youtu.be/pt3B9dHMt8A",
-   "https://youtu.be/2opetUs-CLw",
-   "https://youtu.be/y6RbhPn04Ek"
+   "https://youtu.be/6WeZ0PierY8",
+   "https://youtu.be/6TM_u9tTI5c",
+   "https://youtu.be/rW5ud39-OUU",
+   "https://youtu.be/GGi6q3-DRH8",
+   "https://youtu.be/jCHuJWGEP1g",
+   "https://youtu.be/Ja3bCPCkGjQ",
+   "https://youtu.be/sSf9pkoIFCs",
+   "https://youtu.be/NmBy2A_l6Cw",
+   "https://youtu.be/oNxfzJAK-hk",
+   "https://youtu.be/tQXlDgeLfFE"
   ],
   "playlist": "https://www.youtube.com/playlist?list=PLBaldPWeKMIc"
  },
@@ -68,16 +68,16 @@ window.LINKS = {
    "~해 · ~하세요"
   ],
   "urls": [
-   "https://youtu.be/4_SKg9khIsw",
-   "https://youtu.be/EqKqwTRXWg0",
-   "https://youtu.be/DDZQwAqTuAw",
-   "https://youtu.be/Zcsj_t0RDE0",
-   "https://youtu.be/EW01CWUf6mA",
-   "https://youtu.be/FU79_YfoB3U",
-   "https://youtu.be/4ahGpJ9352Y",
-   "https://youtu.be/Bj-FzO0cHmc",
-   "https://youtu.be/JNVFbdjOqJg",
-   "https://youtu.be/2bA_gt8Gl0w"
+   "https://youtu.be/7TEY8stRRvk",
+   "https://youtu.be/Jja7Cd3W408",
+   "https://youtu.be/BqpyyxMU7w4",
+   "https://youtu.be/mMRgtHF57XE",
+   "https://youtu.be/nlGbC_nHiTs",
+   "https://youtu.be/fHRnYXAl3tk",
+   "https://youtu.be/2B92vXo3QD8",
+   "https://youtu.be/4KWVesyrWGU",
+   "https://youtu.be/0idpOzh6zIE",
+   "https://youtu.be/EqegxfrJhFI"
   ],
   "playlist": "https://www.youtube.com/playlist?list=PLZFCCuhvJ0ac"
  },
@@ -103,21 +103,21 @@ window.LINKS = {
    "~할 (것 같아요 · 거예요 · 만해요)",
    "~하려던 · ~하려고 (해요) · ~하기로 (되어 있어요)",
    "굳은 말",
-   "~하지 (못했어요 · 않았어요)",
-   "to 없이 ~하게",
+   "~하지 (못 · 않)",
+   "(to 없이) ~하게",
    "to만 남기기"
   ],
   "urls": [
-   "https://youtu.be/dsJDIJYrI5I",
-   "https://youtu.be/PtYbcRJAklM",
-   "https://youtu.be/H9KZtzuK8xk",
-   "https://youtu.be/bBrKurV2KW4",
-   "https://youtu.be/bMdsOLMiDrM",
-   "https://youtu.be/VHwddR6vdV4",
-   "https://youtu.be/9mAylp1vrXY",
-   "https://youtu.be/HFWGCm8Sxhs",
-   "https://youtu.be/bZTk9c0bRRg",
-   "https://youtu.be/zgUMpCG5Z-0"
+   "https://youtu.be/c_qcY6IDBW4",
+   "https://youtu.be/CS0Qmuswx34",
+   "https://youtu.be/orSDZAFpC1U",
+   "https://youtu.be/uVX1WjO22wo",
+   "https://youtu.be/szo2x26zTEM",
+   "https://youtu.be/m0053soLaPU",
+   "https://youtu.be/53hFsi-RApY",
+   "https://youtu.be/-OgB6ljj864",
+   "https://youtu.be/-AZ1zs5Cuks",
+   "https://youtu.be/E59hbeH2AwE"
   ],
   "playlist": "https://www.youtube.com/playlist?list=PLROGXrGjMDOU"
  }
