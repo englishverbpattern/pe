@@ -30,7 +30,7 @@
   <h1>영상 안내</h1>
   <p>영상 주소를 불러오는 중입니다.</p>
 </main>
-<script src="links.js"></script>
+<script>document.write('<script src="links.js?v=' + Date.now() + '"><\/script>');   // 2026-12-10: 휴대폰이 옛 주소 목록을 기억하지 않게 늘 새로 받음</script>
 <script>
 // 「그림으로 말하는 to부정사」 책 속 QR은 이 쪽으로 온다:  ?1-5 = 1권 5장, ?3-28 = 3권 28장(장 번호는 책과 같은 1~30),  ?1 = 1권 차례,  (없음) = 세 권 차례.
 // 영상 주소는 links.js 한 곳에서만 바뀐다 (make_links.py 가 videos.json 을 읽어 만든다).
